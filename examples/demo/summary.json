@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "current_sign": "positive=charge, negative=discharge",
+  "sample_count": 131,
+  "matched_cycle_asserted_by_user": false,
+  "max_gap_filter_s": null,
+  "max_observed_gap_s": 120,
+  "skipped_cycle_boundary_intervals": 0,
+  "skipped_large_gap_intervals": 0,
+  "total_elapsed_s": 11400,
+  "temperature_min_c": 25.0,
+  "temperature_max_c": 31.0,
+  "voltage_min_v": 11.399999999999999,
+  "voltage_max_v": 14.4,
+  "totals": {
+    "charge_ah": 1.9666666666666694,
+    "discharge_ah": 1.9666666666666694,
+    "charge_wh": 25.959999999999997,
+    "discharge_wh": 24.58333333333334,
+    "integrated_duration_s": 11400.0,
+    "observed_discharge_charge_energy_ratio_pct": 94.69696969696973,
+    "round_trip_efficiency_pct": null
+  },
+  "cycles": {
+    "demo-001": {
+      "charge_ah": 1.9666666666666694,
+      "discharge_ah": 1.9666666666666694,
+      "charge_wh": 25.959999999999997,
+      "discharge_wh": 24.58333333333334,
+      "integrated_duration_s": 11400.0,
+      "observed_discharge_charge_energy_ratio_pct": 94.69696969696973,
+      "round_trip_efficiency_pct": null
+    }
+  },
+  "segments": [
+    {
+      "cycle_id": "demo-001",
+      "mode": "charge",
+      "start_s": 0.0,
+      "end_s": 3600.0,
+      "duration_s": 3600.0,
+      "capacity_ah": 1.9666666666666694,
+      "energy_wh": 25.959999999999997
+    },
+    {
+      "cycle_id": "demo-001",
+      "mode": "rest",
+      "start_s": 3600.0,
+      "end_s": 4200.0,
+      "duration_s": 600.0,
+      "capacity_ah": 0.0,
+      "energy_wh": 0.0
+    },
+    {
+      "cycle_id": "demo-001",
+      "mode": "discharge",
+      "start_s": 4200.0,
+      "end_s": 11400.0,
+      "duration_s": 7200.0,
+      "capacity_ah": 1.9666666666666694,
+      "energy_wh": 24.58333333333334
+    }
+  ],
+  "data_kind": "synthetic_demo",
+  "source_name": "built-in deterministic synthetic cycle"
+}

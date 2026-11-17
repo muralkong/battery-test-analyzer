@@ -62,3 +62,9 @@ UTF-8 및 UTF-8 BOM을 지원합니다. NaN·무한대·비수치·부족한 열
 직접 구현한 부분: CSV 검증, 0 A 교차 분리, 구간 적분·병합, cycle 집계, 누락 시간 표시, 독립 SVG/HTML 보고서. 테스트는 일정 전류 계산·전류 부호 교차·전압 보간·효율 라벨 조건·누락 구간·정지 구간·입력 오류와 예제 용량을 검증합니다.
 
 보고서는 시험 데이터 해석 도구이며 장비 교정이나 배터리 합격 판정을 대체하지 않습니다. 생산품 판단 기준은 이 프로젝트에 임의로 넣지 않았습니다. 온도 평균이나 정격 대비 SOH를 계산하려면 센서 위치·정격 용량·방전 조건 등 추가 정의가 필요합니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/battery-test-analyzer/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/battery-test-analyzer/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `battery-test-analyzer-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.
